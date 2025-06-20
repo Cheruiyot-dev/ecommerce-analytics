@@ -1,0 +1,63 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.pyc
+
+# Virtual environments
+env/
+venv/
+.analytics_env/
+analytics_env/
+
+# Django
+*.log
+db.sqlite3
+/static/
+/media/
+
+# Airflow
+airflow/airflow.db
+airflow/airflow.cfg
+airflow/unittests.cfg
+airflow/logs/
+
+# VSCode
+.vscode/
+
+# Docker
+*.pid
+*.seed
+*.pid.lock
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Other
+*.bak
+*.swp
+*.swo
+
+# Ignore environment variables and secrets
+.env
+.env.*
+
+# Ignore compiled files
+*.so
+*.dll
+*.dylib
+
+# Ignore coverage reports
+htmlcov/
+.coverage
+.tox/
+
+# Ignore build artifacts
+dist/
+build/
+*.egg-info/
