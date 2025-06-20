@@ -1,0 +1,1 @@
+A Django-based analytics platform for ecommerce, featuring modular apps, Airflow for ETL, and Celery for background tasks. Provides daily sales and product insights. Docker is used for local development and deployment.
