@@ -22,7 +22,7 @@ attrs==25.3.0
 asyncpg
 billiard==4.2.1
 blinker==1.9.0
-cadwyn==5.4.2
+cadwyn==5.4.3
 celery==5.5.3
 certifi==2025.6.15
 cffi==1.17.1
